@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the article below (preferred-citation). To cite the repository snapshot itself, use the Zenodo DOI given here."
+type: software
+title: "Mechanism-resolved interface momentum transfer in immersed-boundary lattice Boltzmann simulations: source code and data"
+authors:
+  - family-names: Jo
+    given-names: Hongju
+    affiliation: "Independent Researcher, Seoul, Republic of Korea"
+    email: jhjoo3217@yonsei.ac.kr
+version: v1.0.0
+date-released: 2026-09-01
+doi: 10.5281/zenodo.22232642
+repository-code: "https://github.com/mulgae-life/iblbm-mechanism-resolved"
+license: MIT
+keywords:
+  - immersed boundary method
+  - lattice Boltzmann method
+  - direct forcing
+  - multi-direct forcing
+  - distribution-function correction
+  - particle sedimentation
+preferred-citation:
+  type: article
+  title: "Mechanism-resolved interface momentum transfer in immersed-boundary lattice Boltzmann simulations"
+  authors:
+    - family-names: Jo
+      given-names: Hongju
+      affiliation: "Independent Researcher, Seoul, Republic of Korea"
+  journal: "Physics of Fluids"
+  volume: 38
+  issue: 9
+  start: "093613"
+  year: 2026
+  month: 9
+  doi: 10.1063/5.0336036
+  url: "https://doi.org/10.1063/5.0336036"
+  notes: "Article number 093613. Author accepted manuscript: arXiv:2609.02298."

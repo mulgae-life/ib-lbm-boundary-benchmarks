@@ -3,9 +3,9 @@
 This repository contains the source code, selected processed benchmark data,
 and final figures supporting the paper:
 
-> **H. Jo**, "Mechanism-Resolved Interface Momentum Transfer in Immersed-Boundary Lattice Boltzmann Simulations," *Physics of Fluids* (accepted 2026), https://doi.org/10.1063/5.0336036.
+> **H. Jo**, "Mechanism-resolved interface momentum transfer in immersed-boundary lattice Boltzmann simulations," *Physics of Fluids* **38**, 093613 (2026), https://doi.org/10.1063/5.0336036.
 >
-> The DOI resolves once the article is published.
+> Author accepted manuscript: [arXiv:2609.02298](https://arxiv.org/abs/2609.02298). Archived snapshot of this repository (v1.0.0): https://doi.org/10.5281/zenodo.22232642.
 
 The benchmark cases are used as controlled probes of four interface
 momentum-transfer mechanisms: prescribed-body local no-slip fidelity,
@@ -175,6 +175,27 @@ videos) are excluded due to file size. These are available from the
 corresponding author upon reasonable request. The two-particle trajectory and
 Reynolds-history scalar time series are bundled under
 `data/two_particle_sedimentation/`.
+
+## Citation
+
+If you use this code or data, please cite the article:
+
+```bibtex
+@article{Jo2026MechanismResolved,
+  author  = {Jo, Hongju},
+  title   = {Mechanism-resolved interface momentum transfer in immersed-boundary lattice {Boltzmann} simulations},
+  journal = {Physics of Fluids},
+  volume  = {38},
+  number  = {9},
+  pages   = {093613},
+  year    = {2026},
+  doi     = {10.1063/5.0336036}
+}
+```
+
+To cite the software and data snapshot itself, use the Zenodo record
+https://doi.org/10.5281/zenodo.22232642 (v1.0.0). Both references are also in
+[`CITATION.cff`](./CITATION.cff), which GitHub renders under "Cite this repository".
 
 ## Author
 
